@@ -22,12 +22,16 @@
     </main>
 
     <footer>
+        {% if page is defined and page.authors %}
+        {% else %}
         <p>
             ---
             <br>
             E-mail: hi@poemgreen.net
         </p>
+        {% endif %}
     </footer>
+
     {% if page is defined and page.title %}
     <script>
         let p = document.querySelector('.progress');
