@@ -6,3 +6,6 @@ command = "bash ./build.sh"
 
 [assets]
 directory = "./public"
+
+[observability]
+enabled = true
